@@ -198,4 +198,10 @@ customer-churn-prediction/
 
 ---
 
+Dataset: Telco Customer Churn
+
+Source: Kaggle
+
+The dataset is used for educational and machine learning portfolio purposes.
+
 **Project Focus:** Machine Learning, Classification, Customer Analytics, and Model Deployment.
